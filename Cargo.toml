@@ -3,7 +3,7 @@ name = "SigmaOS-vhost-user"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS vhost-user component - virtualization"
+description = "SigmaOS vhost-user component - backend dispatch"
 
 [lib]
 name = "vhost_user"
