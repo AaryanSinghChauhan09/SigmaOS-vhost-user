@@ -4,6 +4,9 @@ use std::ffi::OsString;
 use std::path::PathBuf;
 use std::process::{Command, ExitStatus};
 
+/// vhost-user backend: features, mem table, vrings, state machine.
+pub mod backend;
+
 /// Locate a backend binary on PATH or in sbin dirs.
 pub fn find_backend(name: &str) -> Option<String> {
     let mut cands = vec![name.to_string()];
