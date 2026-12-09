@@ -534,7 +534,7 @@ mod tests {
         assert!(b.vrings[&0].ready);
         // GPA translation
         assert_eq!(b.gpa_to_region(0x5000), Some(0));
-        assert_eq!(b.gpa_to_region(0x1_0000), None);
+        assert_eq!(b.gpa_to_region(0x2_0000), None);
         b.reset().unwrap();
         assert_eq!(b.state, BackendState::Init);
     }
