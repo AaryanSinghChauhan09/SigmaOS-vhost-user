@@ -1,6 +1,6 @@
 ---
 name: sigmaos-vhost-user-maintenance
-description: Maintain SigmaOS-vhost-user (system): vhost-user component
+description: "Maintain SigmaOS-vhost-user (system): vhost-user component"
 ---
 
 # SigmaOS-vhost-user Maintenance & Parity Skill
