@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** vhost-user component
+- **Description:** vhost-user multicall CLI - backend dispatch over system tools
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-vhost-user` · Version `0.1.0` · Kind `virtualization` · Category `Virtualization`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

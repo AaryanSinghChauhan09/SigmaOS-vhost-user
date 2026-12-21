@@ -3,7 +3,7 @@ name = "SigmaOS-vhost-user"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "vhost-user component"
+description = "vhost-user multicall CLI - backend dispatch over system tools"
 upstream = []
 
 [contract]
