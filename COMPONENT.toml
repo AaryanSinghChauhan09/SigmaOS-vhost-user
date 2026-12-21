@@ -7,7 +7,7 @@ description = "vhost-user multicall CLI - backend dispatch over system tools"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-vhost-user"]
 depends_on = []
 
 [maturity]
