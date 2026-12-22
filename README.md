@@ -1,6 +1,6 @@
 # SigmaOS-vhost-user
 
-- **Description:** vhost-user component
+- **Description:** vhost-user multicall CLI - backend dispatch over system tools
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~663 non-empty LOC
 - **Tests:** `tests/` present
